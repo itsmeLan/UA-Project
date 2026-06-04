@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Default Theme fallback */
+:root {
+  --color-black: #000000;
+  --color-white: #ffffff;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Theme 2: Midnight Dark */
+.theme-midnight {
+  --color-black: #ffffff;
+  --color-white: #121212;
+}
+
+/* Theme 3: Crimson & Cream */
+.theme-crimson {
+  --color-black: #800000;
+  --color-white: #fffdd0;
+}
+
+/* Theme 4: Navy & Bone */
+.theme-navy {
+  --color-black: #000080;
+  --color-white: #e3dac9;
+}
+
+/* Theme 5: Forest & Mint */
+.theme-forest {
+  --color-black: #013220;
+  --color-white: #f5fffa;
+}
+
+/* Theme 6: Cyber Neon */
+.theme-cyber {
+  --color-black: #39ff14;
+  --color-white: #1a1a1a;
+}
